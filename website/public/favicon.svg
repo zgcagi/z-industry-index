@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ziiSky" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B9BFF"/>
+      <stop offset="1" stop-color="#367AF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ziiSky)"/>
+  <path d="M16 46L23 26" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M29 46L39 18" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M43 46L48 31" stroke="white" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="49.5" cy="22" r="3.6" fill="#A5F3FC"/>
+</svg>

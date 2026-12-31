@@ -1,0 +1,35 @@
+name: "Industrial Co-Building & Partnership"
+description: "Propose industrial scenarios, audit tasks, or co-build upcoming ZII tracks."
+title: "[Partnership] <Organization> — <Track / Domain>"
+labels: ["enterprise-partnership"]
+body:
+  - type: input
+    id: organization
+    attributes:
+      label: "Organization Name"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: "Target ZII Track(s)"
+      multiple: true
+      options:
+        - "ZII-OR (Operations Research)"
+        - "ZII-Design (Engineering Design)"
+        - "ZII-Sim (Modeling & Simulation)"
+        - "ZII-Control (Real-Time Feedback Control)"
+        - "ZII-Diag (Fault Diagnosis & Recovery)"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Scenario or Collaboration Notes"
+      placeholder: "Briefly describe your domain or intended collaboration (do not include confidential data)."
+  - type: input
+    id: contact
+    attributes:
+      label: "Contact Person & Email"
+    validations:
+      required: true

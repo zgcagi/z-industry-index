@@ -1,0 +1,49 @@
+name: "Model / Agent Evaluation Submission"
+description: "Submit a foundation model or agent harness for evaluation on ZII benchmarks."
+title: "[Eval Submission] <Model Name> + <Harness Name>"
+labels: ["leaderboard-submission"]
+body:
+  - type: input
+    id: system_name
+    attributes:
+      label: "System Name"
+      placeholder: "e.g., Model-v1 + Agent Harness"
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: "Organization"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: "Benchmark Track"
+      options:
+        - "ZII-OR (Operations Research)"
+        - "Upcoming ZII Series Track"
+    validations:
+      required: true
+  - type: dropdown
+    id: openness
+    attributes:
+      label: "Access Type"
+      options:
+        - "Open Weights"
+        - "Proprietary / API"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Configuration & Reproducibility Details"
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: "Contact Email"
+      placeholder: "name@example.com"
+    validations:
+      required: true
